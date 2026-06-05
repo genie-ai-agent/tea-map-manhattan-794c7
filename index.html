@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Steeped — The 10 Best Tea Spots in Manhattan</title>
+  <meta name="description" content="A hand-picked map of the ten best tea spots in Manhattan. Afternoon tea, gong fu cha, matcha bars, and one very British scone." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <span class="steam" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span class="cup" aria-hidden="true">☕</span>
+      </div>
+      <h1>
+        <span class="kicker">A Manhattan field guide</span>
+        <span class="title">The Ten Best <em>Tea</em> Spots</span>
+      </h1>
+      <p class="deck">From a West Village scone to a 90-tea gong fu bar on the Upper West Side. Tap a pin, find your pour.</p>
+      <div class="chips" id="filterChips" role="tablist" aria-label="Filter by style"></div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="map-card" aria-label="Map of tea spots">
+      <div id="map"></div>
+      <div class="map-legend">
+        <span><i style="background:#ffd166"></i>Afternoon Tea</span>
+        <span><i style="background:#9ad8b6"></i>Gong Fu / Asian</span>
+        <span><i style="background:#ff9bbf"></i>Matcha Bar</span>
+        <span><i style="background:#a7c7ff"></i>Hotel Tea</span>
+      </div>
+    </section>
+
+    <section class="list-card" aria-label="List of tea spots">
+      <div class="list-head">
+        <h2>The List</h2>
+        <span class="count" id="count">10 spots</span>
+      </div>
+      <ol id="spotList" class="spot-list"></ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Vibe-coded for the tea-curious. Hours and prices change. Always call ahead.</p>
+    <p class="tiny">Map © OpenStreetMap contributors · tiles by CARTO</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
